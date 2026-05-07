@@ -1,0 +1,339 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Bar Alegría | Calasparra</title>
+
+  <style>
+    * {
+      box-sizing: border-box;
+      scroll-behavior: smooth;
+    }
+
+    body {
+      margin: 0;
+      font-family: Arial, sans-serif;
+      background: #fffaf6;
+      color: #3b2a22;
+    }
+
+    nav {
+      position: fixed;
+      top: 0;
+      width: 100%;
+      background: rgba(59, 42, 34, 0.96);
+      padding: 16px 20px;
+      text-align: center;
+      z-index: 1000;
+    }
+
+    nav a {
+      color: white;
+      text-decoration: none;
+      margin: 0 14px;
+      font-weight: bold;
+      font-size: 15px;
+    }
+
+    nav a:hover {
+      color: #f2b38f;
+    }
+
+    section {
+      padding: 90px 20px;
+    }
+
+    .hero {
+      min-height: 100vh;
+      padding-top: 140px;
+      text-align: center;
+      color: white;
+      background:
+        linear-gradient(rgba(30,18,10,0.72), rgba(30,18,10,0.72)),
+        url("https://images.unsplash.com/photo-1555396273-367ea4eb4db5?auto=format&fit=crop&w=1600&q=80");
+      background-size: cover;
+      background-position: center;
+    }
+
+    .hero h1 {
+      font-size: 64px;
+      margin-bottom: 10px;
+    }
+
+    .hero p {
+      font-size: 22px;
+      max-width: 760px;
+      margin: 18px auto;
+    }
+
+    .btn {
+      display: inline-block;
+      background: #d86445;
+      color: white;
+      padding: 15px 32px;
+      border-radius: 30px;
+      text-decoration: none;
+      font-weight: bold;
+      margin: 10px;
+    }
+
+    .btn.dark {
+      background: #3b2a22;
+    }
+
+    h2 {
+      text-align: center;
+      font-size: 38px;
+      margin-bottom: 15px;
+    }
+
+    .intro {
+      max-width: 780px;
+      margin: 0 auto;
+      text-align: center;
+      font-size: 18px;
+      line-height: 1.7;
+    }
+
+    .cards {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: 28px;
+      margin-top: 40px;
+    }
+
+    .card {
+      background: white;
+      width: 290px;
+      border-radius: 18px;
+      overflow: hidden;
+      box-shadow: 0 8px 22px rgba(0,0,0,0.12);
+    }
+
+    .card img {
+      width: 100%;
+      height: 210px;
+      object-fit: cover;
+    }
+
+    .card-content {
+      padding: 22px;
+    }
+
+    .card-content h3 {
+      margin-top: 0;
+      font-size: 24px;
+    }
+
+    .cream {
+      background: #f5eee8;
+    }
+
+    .review-box {
+      background: white;
+      max-width: 420px;
+      margin: 35px auto;
+      padding: 35px;
+      border-radius: 20px;
+      text-align: center;
+      box-shadow: 0 8px 22px rgba(0,0,0,0.12);
+    }
+
+    .score {
+      font-size: 58px;
+      font-weight: bold;
+    }
+
+    .contact-grid {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: 24px;
+      margin-top: 35px;
+    }
+
+    .contact-item {
+      background: #fffaf6;
+      width: 280px;
+      padding: 28px;
+      border-radius: 18px;
+      text-align: center;
+      box-shadow: 0 8px 22px rgba(0,0,0,0.10);
+    }
+
+    footer {
+      background: #3b2a22;
+      color: white;
+      text-align: center;
+      padding: 35px 20px;
+    }
+
+    @media (max-width: 700px) {
+      nav a {
+        display: inline-block;
+        margin: 6px;
+        font-size: 14px;
+      }
+
+      .hero h1 {
+        font-size: 44px;
+      }
+
+      .hero p {
+        font-size: 18px;
+      }
+    }
+  </style>
+</head>
+
+<body>
+
+  <nav>
+    <a href="#inicio">Inicio</a>
+    <a href="#nosotros">Nosotros</a>
+    <a href="#carta">Carta</a>
+    <a href="#resenas">Reseñas</a>
+    <a href="#ubicacion">Ubicación</a>
+    <a href="#contacto">Contacto</a>
+  </nav>
+
+  <section id="inicio" class="hero">
+    <h1>Bar Alegría</h1>
+    <p>Comida casera, tapas, paella y ambiente familiar en Calasparra.</p>
+    <p>⭐ 4,5/5 · 242 reseñas · 10-20 € por persona</p>
+    <a href="#carta" class="btn">Ver carta</a>
+    <a href="#ubicacion" class="btn dark">Cómo llegar</a>
+  </section>
+
+  <section id="nosotros">
+    <h2>El sabor de lo auténtico</h2>
+    <p class="intro">
+      Bar Alegría es un restaurante situado en Calasparra, Murcia, especializado en cocina casera,
+      tapas, paella y platos tradicionales. Un lugar cercano, familiar y perfecto para comer allí,
+      pedir para llevar o compartir una cena con amigos.
+    </p>
+
+    <div class="cards">
+      <div class="contact-item">
+        <h3>🍽️ Cocina casera</h3>
+        <p>Platos tradicionales preparados con sabor auténtico.</p>
+      </div>
+
+      <div class="contact-item">
+        <h3>🥘 Especialidades</h3>
+        <p>Paella, tapas variadas y el famoso fantasma.</p>
+      </div>
+
+      <div class="contact-item">
+        <h3>⭐ Valoración alta</h3>
+        <p>4,5 estrellas con más de 240 reseñas de clientes.</p>
+      </div>
+    </div>
+  </section>
+
+  <section id="carta" class="cream">
+    <h2>Nuestra carta</h2>
+    <p class="intro">
+      Una selección de platos pensados para disfrutar de la comida de siempre.
+    </p>
+
+    <div class="cards">
+      <div class="card">
+        <img src="https://images.unsplash.com/photo-1515443961218-a51367888e4b?auto=format&fit=crop&w=900&q=80" alt="Paella">
+        <div class="card-content">
+          <h3>Paella</h3>
+          <p>Uno de los platos destacados de la casa, ideal para compartir.</p>
+        </div>
+      </div>
+
+      <div class="card">
+        <img src="https://images.unsplash.com/photo-1544025162-d76694265947?auto=format&fit=crop&w=900&q=80" alt="Tapas variadas">
+        <div class="card-content">
+          <h3>Tapas variadas</h3>
+          <p>Perfectas para acompañar una bebida y disfrutar en compañía.</p>
+        </div>
+      </div>
+
+      <div class="card">
+        <img src="https://images.unsplash.com/photo-1565299585323-38d6b0865b47?auto=format&fit=crop&w=900&q=80" alt="Especialidad">
+        <div class="card-content">
+          <h3>Fantasma</h3>
+          <p>Especialidad muy valorada por los clientes del Bar Alegría.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="resenas">
+    <h2>Reseñas de clientes</h2>
+
+    <div class="review-box">
+      <div class="score">4,5</div>
+      <p style="font-size:24px;">⭐⭐⭐⭐⭐</p>
+      <p>Basado en 242 reseñas</p>
+    </div>
+
+    <div class="cards">
+      <div class="contact-item">
+        <p>⭐⭐⭐⭐⭐</p>
+        <p>“Todo buenísimo y los dueños encantadores, te sientes como en familia.”</p>
+      </div>
+
+      <div class="contact-item">
+        <p>⭐⭐⭐⭐⭐</p>
+        <p>“Buen trato, comida de buena calidad, para repetir siempre.”</p>
+      </div>
+
+      <div class="contact-item">
+        <p>⭐⭐⭐⭐⭐</p>
+        <p>“Comida muy buena, servicio rápido y ambiente agradable.”</p>
+      </div>
+    </div>
+  </section>
+
+  <section id="ubicacion" class="cream">
+    <h2>Ubicación</h2>
+    <p class="intro">
+      Estamos en <strong>Av. Juan Ramón Jiménez, 114, 30420 Calasparra, Murcia</strong>.
+    </p>
+
+    <div style="text-align:center; margin-top:35px;">
+      <a href="https://www.google.com/maps/search/?api=1&query=Bar%20Alegria%20Calasparra" target="_blank" class="btn dark">
+        Abrir en Google Maps
+      </a>
+    </div>
+  </section>
+
+  <section id="contacto">
+    <h2>Contacto</h2>
+
+    <div class="contact-grid">
+      <div class="contact-item">
+        <h3>📞 Teléfono</h3>
+        <p>606 26 68 25</p>
+        <a href="tel:606266825" class="btn">Llamar ahora</a>
+      </div>
+
+      <div class="contact-item">
+        <h3>📍 Dirección</h3>
+        <p>Av. Juan Ramón Jiménez, 114<br>Calasparra, Murcia</p>
+      </div>
+
+      <div class="contact-item">
+        <h3>🍴 Servicios</h3>
+        <p>Comer allí<br>Para llevar</p>
+      </div>
+    </div>
+  </section>
+
+  <footer>
+    <h3>Bar Alegría</h3>
+    <p>Av. Juan Ramón Jiménez, 114 · 30420 Calasparra, Murcia</p>
+    <p>Teléfono: 606 26 68 25</p>
+    <p>Web de presentación para trabajo de clase</p>
+  </footer>
+
+</body>
+</html>
